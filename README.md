@@ -1,0 +1,1 @@
+# super-sound-amplifier-windows-file-manager
